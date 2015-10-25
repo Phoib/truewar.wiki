@@ -1,7 +1,10 @@
 Release timeline for True War
 
-0.0.1 First comit 25 October 2015
-0.0.2 Names of sides changed
+0.0.1 First comit _25 October 2015_
+0.0.2 Names of sides changed _25 October 2015_
+
+***
+
 0.0.3 MCV deploys into War Factory
 0.0.4 USA can build only M1A2, M3A3, Humvee, placeholder images
 0.0.5 Russia can build only T14, T15, Tigr, placeholder images
