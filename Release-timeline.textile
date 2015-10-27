@@ -4,10 +4,10 @@ Release timeline for True War
 0.0.2 Names of sides changed _25 October 2015_
 0.0.3 MCV deploys into War Factory _26 October 2015_
 0.0.4 USA can build only M1A2, M3A3, Humvee, placeholder images _26 October 2015_
+0.0.5 Russia can build only T14, T15, Tigr, placeholder images _27 October 2015_
 
 ***
 
-0.0.5 Russia can build only T14, T15, Tigr, placeholder images
 0.0.6 Correct weapon, armor, speed, sight stats
 0.0.7 Command vehicles added, placeholder images
 0.0.8 Placeholder icons added
