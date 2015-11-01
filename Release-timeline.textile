@@ -7,10 +7,10 @@ Release timeline for True War
 0.0.5 Russia can build only T14, T15, Tigr, placeholder images _27 October 2015_
 0.0.6 Correct weapon, armor, speed, sight stats _31 October 2015_
 0.0.7 Command vehicles added, placeholder images _31 October 2015_
+0.0.8 Placeholder icons added _1 November 2015_
 
 ***
 
-0.0.8 Placeholder icons added
 0.0.9 Placeholder loading screen, other icons added
 0.1   Initial release
 0.1.1 Artillery added, placeholder images
