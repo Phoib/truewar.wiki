@@ -36,4 +36,39 @@ Release timeline for True War
 0.3 Third public release
 0.3.1-0.3.9 Correct colors, correct icons
 0.4.1-0.4.9 Correct voices, sound effects
-0.5 New maps replace old maps
+0.5 Fourth public release
+0.5.1 Kaliningrad map
+0.5.2 Estonia map (placeholder name)
+0.5.3 Shellmap
+0.5.4 Poland map (placeholder name)
+0.6 Fifth public release
+0.6.1 Ukraine added
+0.6.2 Novorossiya added
+0.6.3 Debaltseve map
+0.6.4 Illovaisk map
+0.6.5 Donetsk map
+0.7 Sixth public release
+0.7.1 Syria added
+0.7.2 Islamic State added
+0.7.3 Turkey added
+0.7.4 Kobane map
+0.7.5 Falluja map
+0.7.6 Damascus map
+0.7.7 Tikrit map
+0.7.8 Raqqah map
+0.8 Seventh public release
+0.8.1 United Kingdom added
+0.8.2 Germany added
+0.8.3 Norway added
+0.8.4 France added
+0.8.5 Belarus added
+0.8.6 Belarus map
+0.8.7 Norway map
+0.8.8 Germany map
+0.8.9 France map
+0.9 Eight public release
+0.9.1 China added
+0.9.2 Siberia map
+0.9.3 Taiwan map
+0.9.4 Moscow map
+1.0 Big release
