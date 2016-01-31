@@ -17,10 +17,10 @@ Release timeline for True War
 
 ***
 
-0.1.4 Special vehicles added, placeholder images
-0.1.5 War factory health tied to command vehicles
-0.1.6 New vehicles arrive at map edge
-0.1.7 two tiered tech level system 
+0.1.4 War factory health tied to command vehicles
+0.1.5 New vehicles arrive at map edge
+0.1.6 two tiered tech level system 
+0.1.7 Special vehicles added, placeholder images
 0.1.8 Command points for special reinforcements
 0.1.9 Reinforcements per groups
 0.2 Second public release, official icon
