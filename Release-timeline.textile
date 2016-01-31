@@ -27,7 +27,8 @@ Release timeline for True War
 0.2.1 Change to placeholder voxels
 0.2.2 Abrams, T14 changed to faction color voxels, correct shape
 0.2.3 Bradley, T15 changed to faction color voxels, correct shape
-0.2.4 Humvee, Tigr changed to faction color voxels, correct shape
+0.2.3.1 Humvee changed to JLTV
+0.2.4 JLTV, Tigr changed to faction color voxels, correct shape
 0.2.5 Command vehicles changed to faction color voxels, correct shape
 0.2.6 Artillery changed to faction color voxels, correct shape
 0.2.7 Short range AA changed to faction color voxels, correct shape
