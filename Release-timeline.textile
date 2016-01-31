@@ -14,10 +14,10 @@ Release timeline for True War
 0.1.1 Artillery added, placeholder images _24 January 2016_
 0.1.2 CAS, placeholder images _24 January 2016_
 0.1.3 Short range AA added, placeholder images _31 January 2016_
+0.1.4 War factory health tied to command vehicles _31 January 2016_
 
 ***
 
-0.1.4 War factory health tied to command vehicles
 0.1.5 New vehicles arrive at map edge
 0.1.6 two tiered tech level system 
 0.1.7 Special vehicles added, placeholder images
